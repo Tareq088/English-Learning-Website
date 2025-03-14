@@ -4,8 +4,90 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PH Assignment 06</title>
+        <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+        <!-- fontawesome icons -->
+    <link rel="stylesheet" href="styles/all.min.css">
+    <link rel="stylesheet" href="styles/fontawesome.min.css">
+        <!-- TAILWIND + CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet"type="text/css"/>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+        .font-poppins{
+            font-family: "Poppins", sans-serif;
+        }   
+    </style>
 </head>
-<body>
-    Hello
+<body class="font-poppins">
+    <header class="">
+                            <!-- navbar section -->
+        <nav class="w-11/12 mx-auto flex justify-between border-b-2 bg-slate-50 border-slate-100 pt-2 pb-2 px-4 fixed top-0 left-14">
+            <div class="flex justify-center items-center gap-2">
+                <h2 class="text-xl font-bold">English</h2>
+                <img src="assets/logo.png" alt="Logo.png">
+                <h2 class="text-xl font-bold">জানালা</h2>
+            </div>
+            <div class="flex gap-2">
+                <button class="btn btn-outline btn-primary"> <i class="fa-solid fa-circle-question"></i> <a href="#faq-section">FAQ</a></button>
+                <button class="btn btn-outline btn-primary"> <i class="fa-solid fa-book-open"></i><a href="#learn-section">Learn</a></button>
+                <button class="btn btn-outline btn-primary"> <i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</button>  
+            </div>
+        </nav>
+                    <!-- bannner section -->
+        <section class="my-20 w-11/12 mx-auto">
+            <div class="flex items-center">
+                <div class="w-[50%] space-y-2">
+                    <h2 class="text-4xl font-bold"><span class="text-[#00BCFF]">English</span> is Easy !!</h2>
+                    <p>আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা <br> আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে <br> যাবে অন্য একটি Level এ</p>
+                    <input type="text" placeholder="Enter Your Name" class="input" />
+                    <input type="number" placeholder="Enter Login Code (123456)" class="input" />
+                    <br>
+                    <button class="btn btn-primary text-white">Get Started</button>
+                </div>
+                <div class="flex justify-around">
+                    <img class="max-w-[70%]" src="assets/hero-student.png" alt="Hero Student iconic iIc">
+                </div>
+            </div>
+        </section>
+    </header>
+                <!-- Learn section -->
+    <section id="learn-section" class="my-20 w-11/12 mx-auto text-center">
+        <h2 class="text-3xl font-bold mb-4"><span class="text-[#00BCFF]">Let's</span> Learn Vocabularies</h2>
+        <div class="category-container">
+
+        </div>
+    </section>
+                    <!-- Learn section -->
+    <section id="faq-section" class="my-30 w-11/12 mx-auto space-y-4">
+        <h2 class="text-3xl font-bold mb-6 text-center"><span class="text-[#00BCFF]">Frequently</span> Asked Questions</h2>
+        <div class="collapse collapse-plus bg-base-100 border border-base-300">
+            <input type="radio" name="my-accordion-3" checked="checked" />
+            <div class="collapse-title font-semibold">1. How can I start learning English on this website?</div>
+            <div class="collapse-content text-sm">You can start by exploring our beginner lessons, interactive exercises, and quizzes. We also offer structured courses to guide you step by step.</div>
+          </div>
+          <div class="collapse collapse-plus bg-base-100 border border-base-300">
+            <input type="radio" name="my-accordion-3" />
+            <div class="collapse-title font-semibold">2. Is this website free to use?</div>
+            <div class="collapse-content text-sm">yes. But it has pro section also.</div>
+          </div>
+          <div class="collapse collapse-plus bg-base-100 border border-base-300">
+            <input type="radio" name="my-accordion-3" />
+            <div class="collapse-title font-semibold">3. Do I need to create an account?</div>
+            <div class="collapse-content text-sm">Go to "My Account" settings and select "Edit Profile" to make changes.</div>
+          </div>
+          <div class="collapse collapse-plus bg-base-100 border border-base-300">
+            <input type="radio" name="my-accordion-3" />
+            <div class="collapse-title font-semibold">4. How can I build my English vocabulary?</div>
+            <div class="collapse-content text-sm">By Reading English Newspaper, English book, enjoying English movie etc.....</div>
+          </div>
+          <div class="collapse collapse-plus bg-base-100 border border-base-300">
+            <input type="radio" name="my-accordion-3" />
+            <div class="collapse-title font-semibold">5. Do you offer certificates for completed courses?</div>
+            <div class="collapse-content text-sm">Definitely.</div>
+          </div>
+    </section>
 </body>
 </html>
